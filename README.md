@@ -81,6 +81,14 @@ Bridging **industrial automation** (PLC, HMI, SCADA, IIoT, MES) and **software e
 
 ---
 
+## Publications
+
+- **[Hubungan Perilaku Konsumsi Kopi Kekinian Dengan Tingkat Pengeluaran Mahasiswa](https://multidisipliner.org/ijim/article/view/3405)** *(Co-Author)*  
+  *Indonesian Journal of Innovation Multidisipliner Research (IJIM)*, Vol. 4, No. 4, pp. 4594–4606 (Nov 2026) · ISSN `3025-0994` · DOI: [`10.69693/ijim.v4i4.3405`](https://multidisipliner.org/ijim/article/view/3405)  
+  Quantitative cross-sectional study (`n = 50` Bandung university students) analyzing trendy coffee purchase frequency versus monthly expenditure using descriptive statistics and simple linear regression (`p = 0.921`, `R² < 1%`).
+
+---
+
 ## Highlights & Leadership
 
 - **3rd Place — ICT Business Development** at ITASE Fest 7.0 (Telkom University Purwokerto, Nov 2026)
