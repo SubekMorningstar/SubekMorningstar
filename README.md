@@ -7,6 +7,7 @@ Bandung, Indonesia
 
 Bridging **industrial automation** (PLC, HMI, SCADA, IIoT, MES) and **software engineering** (Python, Laravel, Kotlin, Next.js) to build practical, reliable systems.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-subekmorningstar.github.io-DC2626?style=flat-square&logo=githubpages&logoColor=white)](https://subekmorningstar.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Raden%20Aryo-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raden-aryo-dwiputra-permana-a57881373/)
 [![Email](https://img.shields.io/badge/Email-aryo.dwiputra129%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:aryo.dwiputra129@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B62%20895--3384--73352-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/62895338473352)
