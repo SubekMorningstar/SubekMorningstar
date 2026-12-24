@@ -71,6 +71,7 @@ Bridging **industrial automation** (PLC, HMI, SCADA, IIoT, MES) and **software e
 | :--- | :--- | :--- |
 | **[CMMS Sentinel](https://github.com/SubekMorningstar/cmms-sentinel)** | Centralized Computerized Maintenance Management System (CMMS) for structured asset and maintenance management | Python (FastAPI), PHP (Laravel), Vite |
 | **SentinelSCADA** *(Private)* | Predictive maintenance for industrial pumps connecting a virtual PLC (Modbus TCP), fault detection, and SCADA/CMMS control room | Modbus TCP, Python, Next.js |
+| **KopiGrade** *(Private)* | Mobile-first AI web app for Arabica coffee bean quality grading with YOLO11s multi-bean detection (mAP@50 97.08%), Custom CNN + Grad-CAM XAI (95.83%), Lot Mode & A4 reports | YOLO11s, ONNX Runtime, TFLite, Flask, WebRTC |
 | **[SmartFarm IoT & AI Copilot](https://github.com/SubekMorningstar/smart-farm)** | Precision dairy farming telemetry and automation dashboard with smart actuators and AI assistant | ESP32 Mesh, Python, Tailwind CSS |
 | **[Rupiah Currency Vision AI](https://github.com/SubekMorningstar/rupiah-currency-vision)** | Real-time Indonesian Rupiah (IDR) banknote detection and automatic cash-counting web application | Ultralytics YOLO, FastAPI, WebRTC |
 | **[Creatorku](https://creatorku.web.id)** | Two-sided creator-brand marketplace and campaign workspace with AI matching, payment holding, and 9:16 video review | Next.js, TypeScript, Cloudflare Workers |
