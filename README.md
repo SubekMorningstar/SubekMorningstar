@@ -93,7 +93,7 @@ Bridging **industrial automation** (PLC, HMI, SCADA, IIoT, MES) and **software e
 ## Highlights & Leadership
 
 - **3rd Place — ICT Business Development** at ITASE Fest 7.0 (Telkom University Purwokerto, Nov 2026)
-- **Head of Supervisory Commission 2** at HIMAMO, Politeknik Manufaktur Negeri Bandung (2026–2027)
-- **Chairperson of Election Commission (Pemira)** at HIMAMO & **Disciplinary Commission** at MP3 2026 (BEM-KM Polman Bandung)
+- **Head of Supervisory Commission 2** at Majelis Tinggi Himpunan HIMAMO, Politeknik Manufaktur Negeri Bandung (2026–2027)
+- **Chairperson of Election Commission (Pemira)** at Majelis Tinggi Himpunan HIMAMO & **Disciplinary Commission** at MP3 2026 (BEM-KM Polman Bandung)
 - **Former Automotive Technician Intern** at PT Srikandi Diamond Motors (Mitsubishi Leuwipanjang, Jul–Sep 2022)
 - **Certified Languages:** Indonesian (Native) · English (*English for Receptionist*, Score 97) · Japanese (*Manufacturing Communication*, SKKNI No. 238/2022, Score 90)
