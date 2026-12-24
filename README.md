@@ -9,6 +9,7 @@ Bridging **industrial automation** (PLC, HMI, SCADA, IIoT, MES) and **software e
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Raden%20Aryo-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raden-aryo-dwiputra-permana-a57881373/)
 [![Email](https://img.shields.io/badge/Email-aryo.dwiputra129%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:aryo.dwiputra129@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B62%20895--3384--73352-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/62895338473352)
 [![Instagram](https://img.shields.io/badge/Instagram-%40r.aryodprmna-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/r.aryodprmna)
 [![TikTok](https://img.shields.io/badge/TikTok-%40ruang.wawasan__-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@ruang.wawasan_)
 
